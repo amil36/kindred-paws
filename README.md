@@ -225,7 +225,7 @@ Menyimpan data pengajuan adopsi:
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/kindred-paws.git
+git clone https://github.com/amil36/kindred-paws.git
 cd kindred-paws
 ```
 
